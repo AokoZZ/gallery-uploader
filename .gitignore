@@ -1,0 +1,27 @@
+# Environment / secrets
+.env
+.env.local
+
+# Gallery data (user-specific)
+gallery.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
